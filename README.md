@@ -40,4 +40,4 @@ The dashboard has four tabs: data exploration, model training, clustering (K-mea
 prediction for an uploaded file. An upload needs C-MAPSS layout: 26 space-separated columns, no
 header (engine, cycle, 3 settings, 21 sensors).
 
-Data: [NASA Prognostics Data Repository](https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/).
+Data: [NASA Prognostics Data Repository](https://data.nasa.gov/dataset/cmapss-jet-engine-simulated-data).
